@@ -1,0 +1,40 @@
+﻿{
+  "Chart": {
+    "Symbol": "EURUSD",
+    "Period": "h8"
+  },
+  "Parameters": {
+    "MaxPatternsOnChart": 13,
+    "FibonacciTolerance": 60,
+    "MaxIntervalXA": 82,
+    "MaxIntervalAB": 144,
+    "MaxIntervalBC": 99,
+    "MaxIntervalCD": 76,
+    "ScanStep": 2,
+    "BarsToScan": 5708,
+    "EnableAutomaticTrading": true,
+    "VolumeInLots": 0.1,
+    "StopLossPips": 47.0,
+    "TakeProfitPips": 27.0,
+    "MaximumOpenPositions": 9,
+    "CloseOppositePositions": true,
+    "TradeExistingSignalsOnStart": false,
+    "TradeLabel": "HarmonicPatternBot",
+    "EnableTrailingStop": false,
+    "TrailingStartPips": 20.0,
+    "TrailingDistancePips": 10.0,
+    "EnableTelegramNotifications": false,
+    "TelegramBotToken": "",
+    "TelegramChatId": "",
+    "TelegramMinimumConfidence": 5,
+    "NotifyExistingSignalsOnStart": true,
+    "TelegramMessagePrefix": "HARMONIC SIGNAL",
+    "UseGartley": true,
+    "UseBat": true,
+    "UseButterfly": true,
+    "UseCrab": true,
+    "UseCypher": true,
+    "UseShark": true,
+    "UseABCD": true
+  }
+}
